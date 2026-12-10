@@ -12,6 +12,4 @@ def calculate(num1, num2, operation):
     elif operation == "/":
         return num1/num2
 result= calculate(num1,num2,operation)
-
-
 print("The result is:", result)
