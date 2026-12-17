@@ -1,0 +1,82 @@
+#all the list funtions 
+#Lists are used to store multiple items in a single variable.
+#Lists are ordered, mutable, and allow duplicate values.
+list1 = ["apple", "banana", "cherry"]
+list1.append("orange")  
+#print(list1) 
+#for fruit in list1:
+#   print(fruit)
+list2 = [5, True, "hello", 3.14, "hello"]
+print(list2)
+print(list2[0])
+#print(list2[5]) out of index error
+for i in list2:
+    print(i)
+
+if "banana" in list1:
+    print("Yes, 'banana' is in the fruits list")
+else:
+    print("No, 'banana' is not in the fruits list")
+
+print(len(list1))
+
+list1.append("kiwi")
+print(list1)
+
+list2.insert(1, "orange")
+print(list2)
+
+item=list1.pop()
+print(item)
+print(list1)
+list1.remove("banana")
+print(list1)
+#list1.clear() returns empty list
+#print(list1)
+
+list1.reverse()
+print(list1)
+
+#list1.sort()
+#print(list1)
+
+newlist = sorted(list1)
+print(newlist)
+print(list1)
+
+mylist = [0]*5
+print(mylist)
+
+mylist2 = [1, 2, 3]
+mylist3 = mylist + mylist2
+print(mylist3)
+
+#slicing
+mylist4 = [1, 2, 3, 4, 5]
+a=mylist4[1:4]
+print(a)
+a=mylist4[::-1]
+print(a)
+a=mylist4[::2]
+print(a)
+
+list_cpy = mylist4.copy()
+print(list_cpy)
+
+#dont copy list using assignment operator
+#list_cpy2 = mylist4
+#list_cpy2.append(6)
+#print(list4)
+# This will also change the original list because both variables point to the same list in memory.
+#we can also copy list using slicing
+list_cpy3 = mylist4[:]
+list_cpy3.append(6)
+print(list_cpy3)    
+print(mylist4)
+
+#List comprehension
+a=[1,2,3,4,5,6]
+
+b=[i*i for i in a]
+print(a)
+print(b)
